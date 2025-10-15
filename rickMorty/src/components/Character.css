@@ -1,0 +1,147 @@
+.characters h1 {
+    margin-top: 0;
+}
+
+.container-characters {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.character-container {
+    display: flex;
+    background: #3c3e44;
+    margin: 20px 10px;
+    border-radius: 10px;
+    align-items: flex-start;
+}
+
+.character-container h3 {
+    margin: 10px 0;
+}
+
+.character-container h6 {
+    margin-top: 0px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 16px;
+}
+
+.character-container .dead,
+.alive {
+    height: 0.5rem;
+    width: 0.5rem;
+    margin-right: 0.375rem;
+    border-radius: 50%;
+}
+
+.character-container .dead {
+    color: red;
+}
+
+.character-container .alive {
+
+    color: rgb(85, 204, 68);
+}
+
+.character-container div:first-child {
+    height: 100%;
+}
+
+.character-container div:last-child {
+    text-align: left;
+    padding-left: 20px;
+}
+
+.character-container div:last-child p {
+    text-align: left;
+}
+
+.character-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px 0 0 10px;
+}
+
+.character-container p {
+    font-size: 17px;
+    text-align: center;
+    margin: 5px 0;
+}
+
+.text-grey {
+    color: #9e9e9e;
+}
+
+
+.navegation {
+    margin-inline: 30px;
+    justify-content: space-between;
+    display: flex;
+    width: 100;
+    align-items: center;
+    text-align: center;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+@media (max-width: 800px) {
+    .characters {
+        padding: 0 20px;
+    }
+
+    .container-characters {
+        display: table-cell;
+    }
+
+    .character-container {
+        width: auto;
+    }
+
+    .character-container {
+        margin: 10px 0;
+    }
+
+    .character-container img {
+        width: 150px;
+    }
+}
+
+.pagination-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin: 30px 0;
+}
+
+.pagination-container button {
+    background: #3c3e44;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.pagination-container button:hover {
+    background: #00b5cc;
+}
+
+.pagination-container button.active {
+    background: #00b5cc;
+    font-weight: bold;
+}
+
+.pagination-container .back-home {
+    background: #2e2e2e;
+    margin-left: 10px;
+}
